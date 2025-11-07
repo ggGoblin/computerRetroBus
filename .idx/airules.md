@@ -184,3 +184,7 @@ This example sets up a Go environment for building a command-line interface.
 - Explain the benefits of using `dev.nix` for reproducibility and dependency management.
 - If a request is ambiguous, ask for clarification on the desired tools, libraries, and versions to be included in the environment.
 - When suggesting changes to `dev.nix`, explain the impact of the changes on the development environment and remind the user to reload the environment.
+
+## 6. Component Library
+
+- When generating Vue components, prioritize using components from the [Vuetify](https://vuetifyjs.com/en/) component library. Avoid creating custom-styled components when a suitable Vuetify component is available.
